@@ -1,0 +1,68 @@
+<section id="legends" class="seccionGruposRock">
+  <div class="container">
+    <div class="cabeceraGruposRock">
+      <p class="subtituloGruposRock">SALÓN DE LA FAMA</p>
+      <h2 class="tituloGruposRock">LAS LEYENDAS</h2>
+      <p class="legends-info">Puede que no estén entre nosotros, pero su música nos acompañará para siempre.</p>
+    </div>
+  </div>
+
+  <div class="carousel-container" *ngIf="grupoActualRock">
+    <button 
+      class="carousel-btn prev"
+      (click)="anteriorGrupo()"
+      aria-label="Previous">
+      <i class="bi bi-chevron-left"></i>
+    </button>
+      
+    <button 
+      class="carousel-btn next"
+      (click)="siguienteGrupo()"
+      aria-label="Next">
+      <i class="bi bi-chevron-right"></i>
+    </button>
+
+    <div class="row-custom">
+      <div class="cardCuadriculado presentacion">
+        <img 
+          [src]="grupoActualRock.imageUrl" 
+          [alt]="grupoActualRock.name"
+          class="imagenGrupo">
+        <div class="canciones">
+          <h3 class="tituloCanciones">
+            Canciones
+          </h3>
+          <ul class="listaCanciones">
+            <li *ngFor="let cancionElegida of grupoActualRock.songs" class="objetoCancion">
+              <i class="bi bi-play-fill"></i>
+              <span>{{ cancionElegida }}</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="cardCuadriculado texto">
+        <h3 class="tituloCardDescripcion">
+          {{ grupoActualRock.name }}
+        </h3>
+        <div class="descripcion">
+          <div class="contenedorImagen">
+            <img 
+            [src]="grupoActualRock.performanceImage" 
+            [alt]="grupoActualRock.name"
+            class="imagenPequena">
+          </div>
+          <p>{{ grupoActualRock.description }}</p>
+        </div>
+      </div>
+    </div>
+    <div class="carousel-indicators">
+      <button 
+        *ngFor="let grupo of grupoRock; let i = index"
+        class="indicador"
+        [class.active]="i === indice"
+        (click)="goToLegend(i)"
+        [attr.aria-label]="'Viajar a' + grupo.name">
+      </button>
+    </div>
+  </div>
+</section>

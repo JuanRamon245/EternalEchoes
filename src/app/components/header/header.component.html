@@ -1,0 +1,62 @@
+<header 
+  class="header fixed-top transition-all"
+  [class.scrolled]="isScrolled">
+  <nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container-fluid">
+      <div class="foto">
+        <img src="LogoWeb.png" alt="Logo" />
+      </div>
+      
+      <a routerLink="/" class="navbar-brand tracking-wide">
+        ETERNAL ECHOES
+      </a>
+
+      <button 
+        class="navbar-toggler border-0" 
+        type="button"
+        (click)="abrirMenuMovil()"
+        [attr.aria-expanded]="menuMovilAbierto">
+        <i class="bi" 
+           [class.bi-x-lg]="menuMovilAbierto" 
+           [class.bi-list]="!menuMovilAbierto">
+        </i>
+      </button>
+      
+      <div class="links collapse navbar-collapse">
+        <ul class="navbar-nav">
+          <li class="nav-item" *ngFor="let objetos of navegacion">
+            <a 
+              class="nav-link tracking-wide"
+              [routerLink]="objetos.route"
+              [fragment]="objetos.fragment"
+              (click)="viajarSeccion(objetos.fragment)"
+              routerLinkActive="active"
+              [routerLinkActiveOptions]="{exact: objetos.route === '/'}">
+              {{ objetos.nombre }}
+            </a>
+          </li>
+        </ul>
+      </div>
+      
+      <div class="boton">
+        <a routerLink="/tickets" class="btn btn-danger btn-sm me-4">
+          ENTRADAS
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="menuMovil" [class.show]="menuMovilAbierto">
+    <ul class="list-unstyled p-4">
+      <li class="mb-3" *ngFor="let objetos of navegacion">
+        <a 
+          [routerLink]="objetos.route"
+          [fragment]="objetos.fragment"
+          (click)="viajarSeccion(objetos.fragment)"
+          class="linksMenuMovil">
+          {{ objetos.nombre }}
+        </a>
+      </li>
+    </ul>
+  </div>
+</header>

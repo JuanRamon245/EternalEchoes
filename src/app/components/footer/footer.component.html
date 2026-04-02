@@ -1,0 +1,56 @@
+<footer class="footer">
+    <div class="row footerGrid">
+      
+      <div class="col-lg-4 footerColumnas">
+        <h3 class="footerTitulo">ETERNAL ECHOES</h3>
+        <p class="footerDescripcion">
+          Un tributo a quienes dieron forma a nuestra existencia. 
+        </p>
+        <div class="linksRedesSociales">
+          <a *ngFor="let social of redesSociales"
+             [href]="social.url"
+             class="linkRedSocial"
+             [attr.aria-label]="social.nombre"
+             target="_blank">
+            <i class="bi {{ social.icono }}"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6 footerColumnas">
+        <h4 class="footerSubtitulo">Páginas</h4>
+        <ul class="footerLista">
+          <li *ngFor="let link of links">
+            <a [routerLink]="link.route"
+               [fragment]="link.fragment"
+               (click)="scrollToSection(link.fragment)"
+               class="footerEnlaces">
+              {{ link.nombre }}
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <div class="col-lg-4 col-md-6 footerColumnas">
+        <h4 class="footerSubtitulo">Event Information</h4>
+        <ul class="footerLista">
+          <li><i class="bi bi-calendar-event"></i> 27 Julio, 2026</li>
+          <li><i class="bi bi-geo-alt"></i> Movistar arena</li>
+          <li><i class="bi bi-clock"></i> Abrimos a las 19:00</li>
+          <li><i class="bi bi-envelope"></i> info&#64;eternalechoes.com</li>
+        </ul>
+      </div>
+    </div>
+
+    <hr class="footerDivisor">
+
+    <div class="row">
+      <div class="col-12 footerDerechos">
+        <p>
+          &copy; {{ anoActual }} Eternal Echoes. All rights reserved. | 
+          <a href="#" class="legalEn">Privacy Policy</a> | 
+          <a href="#" class="legalEn">Terms of Service</a>
+        </p>
+      </div>
+    </div>
+</footer>

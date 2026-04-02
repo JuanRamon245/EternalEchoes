@@ -1,0 +1,154 @@
+.footer {
+  background-color: #0a0a0a !important;
+  color: #ffffff;
+  padding: 3rem 5rem;
+  width: 100%;
+  border-top: 1px solid #333333;
+}
+
+.footerGrid {
+  --bs-gutter-y: 1.5rem;
+}
+
+.footerColumnas {
+  margin-bottom: 2rem;
+}
+
+.footerTitulo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  margin-bottom: 1rem;
+}
+
+.footerDescripcion {
+  color: #6c757d;
+  margin-bottom: 1.5rem;
+}
+
+.footerSubtitulo {
+  font-size: 1rem;
+  text-transform: uppercase;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  margin-bottom: 1rem;
+}
+
+.linksRedesSociales {
+  display: flex;
+  gap: 1rem
+}
+
+.linkRedSocial {
+  transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border: 1px solid #333333;
+  border-radius: 50%;
+  color: #6c757d;
+  text-decoration: none;
+
+  i { font-size: 1.25rem; }
+
+  &:hover {
+    color: #ff3333 !important;
+    border-color: #ff3333;
+    transform: translateY(-3px);
+  }
+}
+
+.footerLista {
+  list-style: none;
+  padding: 0;
+    
+  li {
+    margin-bottom: 0.5rem;
+    color: #6c757d;
+      
+    i { margin-right: 0.5rem; }
+  }
+}
+
+.footerEnlaces, .legalEn {
+  color: #6c757d;
+  text-decoration: none;
+  display: inline-block;
+  transition: all 0.2s ease;
+  position: relative;
+
+  &::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 0;
+    height: 1px;
+    background-color: #ff3333;
+    transition: width 0.3s ease;
+  }
+
+  &:hover {
+    color: #ffffff !important;
+    padding-left: 5px;
+    &::after { width: 100%; }
+  }
+}
+
+.footerDivisor {
+  border-color: #444;
+  margin: 1.5rem 0;
+}
+
+.footerDerechos {
+  text-align: center;
+  color: #6c757d;
+  font-size: 0.875rem;
+    
+  p { margin-bottom: 0; }
+}
+
+@media (max-width: 991px) {
+  .footerColumnas {
+    margin-bottom: 0;
+  }
+}
+
+@media (max-width: 500px) {
+  .footer {
+    padding: 1.5rem 3rem;
+  }
+
+  .footerTitulo {
+    font-size: 1.2rem;
+    letter-spacing: 0.1em;
+  }
+
+  .footerDescripcion {
+    font-size: 0.8rem;
+  }
+
+  .footerSubtitulo {
+    font-size: 1rem;
+  }
+
+  .footerEnlaces {
+    font-size: 0.8rem;
+  }
+
+  .footerLista {
+    font-size: 0.8rem;
+  }
+
+  .linkRedSocial {
+    width: 35px;
+    height: 35px;
+    i { font-size: 1rem; }
+  }
+
+  .footerDerechos {
+    font-size: 0.6rem;
+  }
+}

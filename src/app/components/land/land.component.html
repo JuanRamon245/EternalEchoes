@@ -1,0 +1,28 @@
+<section id="hero" class="seccionLanding">
+  <div class="contenedorVideo">
+    <video #videoSeccion autoplay muted loop preload="auto" class="video-asset">
+      <!--
+          autoplay: hace que se reproduzca el video al estar en la sección
+          muted: sirve para silenciar el video, ya que hay varios navegadores que paran los videos de webs que se autoreproducen con sonido
+          loop: hace que el video al acabar se reproduzca de nuevo en bucle continuo
+          preload="auto": hace que el ideo se descargue cuanto antes en la web, para que no se vea un fondo negro al cargarse la web
+      -->
+      <source src="videoFondo.mp4" type="video/mp4">
+    </video>
+    <div class="overlay"></div>
+    <div class="overlayOscurecedor"></div>
+  </div>
+
+  <div class="landingContenido">
+    <div class="contenedor" [class.fade-in]="isLoaded">
+      <p class="subtitulo">UN TRIBUTO A QUIENES DIERON FORMA A NUESTRA EXISTENCIA</p>
+      <h1 class="titular">LEYENDAS ETERNAS</h1>
+      <p class="descripcion">27 JULIO, 2026 • MOVISTAR ARENA</p>
+    </div>
+
+    <a (click)="viajarSeccion('about')" class="indicadorScroll">
+      <span class="textoScroll">MÁS</span>
+      <i class="bi bi-chevron-down"></i>
+    </a>
+  </div>
+</section>

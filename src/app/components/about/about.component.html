@@ -1,0 +1,35 @@
+<section id="about" class="seccionInformacion">
+    <div class="row cabeceraInformacion">
+      <div class="col-12">
+        <p class="subtitular">SOBRE EL EVENTO</p>
+        <h2 class="titular">UNA NOCHE INOLVIDABLE</h2>
+        <p class="descripcion">
+          Acompañanos a un increible espectaculo para conmemorar a aquellas leyendas que no estan entre nosotros.
+          Nuestras bandas darán conciertos que tratarán
+          de homanejear a aquellos grupos que nos marcaron, dandonos momentos inolvidables.
+        </p>
+      </div>
+    </div>
+
+    <div class="row gridInformacion">
+      <div class="col-lg-4 col-12" *ngFor="let datos of informacion">
+        <div class="cardInf">
+          <div class="feature-body">
+            <div class="icono">
+              <i class="bi {{ datos.icono }}"></i>
+            </div>
+            <h3 class="cardTitulo">{{ datos.titulo }}</h3>
+            <p class="cardTexto">{{ datos.descripcion }}</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="row contenedorBoton">
+      <div class="col-12">
+        <a routerLink="/tickets" class="btn botonEntradas">
+          CONSIGUE YA TUS ENTRADAS
+        </a>
+      </div>
+    </div>
+</section>

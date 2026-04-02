@@ -1,0 +1,443 @@
+.seccionGruposRock{
+  height: 100vh;
+  width: 100%;
+  background-color: #000000;
+  padding: 2rem 0; 
+}
+
+.container {
+  height: 15%;
+}
+
+.cabeceraGruposRock {
+  text-align: center;
+}
+
+.subtituloGruposRock {
+  color: #ff3333;
+  letter-spacing: 0.2em;
+  margin-bottom: 0.7rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  text-transform: uppercase;
+}
+
+.tituloGruposRock {
+  font-size: calc(1rem + 2vw); 
+  font-weight: 800;
+  letter-spacing: 0.2em;
+  color: #ffffff;
+  margin-bottom: 0.5rem;
+  line-height: 1.1;
+  text-transform: uppercase;
+}
+
+.legends-info {
+  color: #999999;
+  letter-spacing: 0.2em;
+  margin-bottom: 1.5rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.carousel-container {
+  height: 85%;
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+  padding: 0;
+  display: flex;
+  align-items: center;
+}
+
+.carousel-btn {
+  position: absolute;
+  
+  top: 50%;
+  transform: translateY(-50%);
+  
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 45px;
+  height: 45px;
+  background: transparent;
+  color: #f8f9fa;
+  border: 3px solid #f8f9fa;
+  border-radius: 5%;
+  cursor: pointer;
+  z-index: 10;
+  transition: all 0.3s ease;
+
+  &:hover {
+    background-color: #f8f9fa;
+    color: #000;
+  }
+
+  &.prev {
+    top: 40%;
+    left: 3rem;
+  }
+
+  &.next {
+    top: 40%;
+    right: 3rem;
+  }
+
+  i {
+    font-size: 1.5rem;
+    -webkit-text-stroke: 1px currentColor;
+  }
+}
+
+.row-custom {
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  height: 85%;
+  padding: 0 8rem;
+  width: 100%;
+  gap: 1rem;
+}
+
+.cardCuadriculado {
+  display: flex;
+  background-color: #000000;
+  border: 1px solid #818385;
+  flex-direction: column;
+  overflow: hidden;
+
+  transition: border-color 0.3s ease;
+
+  &:hover {
+    border-color: #ff3333;
+  }
+}
+
+.cardCuadriculado.presentacion {
+  order: 1;
+  flex: 0 0 auto;
+  flex-direction: column !important;
+  justify-content: flex-start;
+  align-items: stretch;
+  padding: 0;
+}
+
+.texto {
+  order: 2;
+  flex: 1;
+  justify-content: flex-start;
+  text-align: left;
+  padding: 3.5rem;
+}
+
+.imagenGrupo {
+  width: 300px;
+  height: auto;
+  object-fit: cover;
+  object-position: center;
+  filter: grayscale(20%);
+  transition: filter 0.5s ease;
+  border-bottom: 1px solid #818385;
+
+  &:hover {
+    filter: grayscale(0%);
+  }
+}
+
+.tituloCanciones {
+  font-size: 1.5rem; 
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  color: #ffffff;
+  margin-bottom: 1.5rem;
+  text-transform: uppercase;
+  line-height: 1.1;
+}
+
+.canciones {
+  padding: 1.5rem;
+  width: auto;
+  flex: 1;
+}
+
+.listaCanciones {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.objetoCancion {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  color: #f8f9fa;
+  font-size: 0.9rem;
+  margin-bottom: 0.8rem;
+  transition: color 0.5s ease;
+  cursor: pointer;  
+
+  &:hover {
+    color: #ff3333;
+
+    i {
+      background-color: #f8f9fa;
+    }
+  }
+
+  i {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    font-size: 1.1rem;
+    flex-shrink: 0;
+    border: 2px solid #f8f9fa;
+    border-radius: 50%;
+  }
+
+  span {
+    line-height: 1.4;
+  }
+}
+
+.descripcion {
+  height: 100%;
+  width: 100%;
+  display: block;
+  font-size: 1.25rem; 
+  font-weight: 300;
+  color: #97a1ab;
+  margin-top: 8rem;
+  margin-bottom: 1.5rem; 
+  line-height: 1.6;
+}
+
+.tituloCardDescripcion {
+  font-size: 3.5rem; 
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  color: #ffffff;
+  margin-bottom: 1.5rem;
+  text-transform: uppercase;
+  line-height: 1.1;
+}
+
+.descripcion p {
+  width: 100%;
+  text-align: justify;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.contenedorImagen {
+  float: right;
+  width: 20%;
+  margin-left: 1.5rem;
+  margin-bottom: 1rem;
+  display: flex;
+  justify-content: center;
+  align-items: start;
+}
+
+.imagenPequena {
+  width: 80%;
+  height: auto;
+  margin-left: 1.5rem;
+  margin-bottom: 1rem;
+  object-fit: contain;
+  filter: grayscale(20%);
+  transition: filter 0.3s ease;
+  animation: rotate-shake 8s ease-in-out infinite;
+
+  &:hover {
+    filter: grayscale(0%);
+  }
+}
+
+@keyframes rotate-shake {
+  0% {
+    transform: rotate(25deg);
+  }
+  
+  20% {
+    transform: rotate(27deg);
+  }
+  
+  40% {
+    transform: rotate(25deg);
+  }
+  
+  50% {
+    transform: rotate(-25deg);
+  }
+  
+  67.5% {
+    transform: rotate(-27deg);
+  }
+  
+  82.5% {
+    transform: rotate(-25deg);
+  }
+  
+  100% {
+    transform: rotate(25deg);
+  }
+}
+
+.carousel-indicators {
+  display: flex;
+  justify-content: center;
+  align-items: end;
+  height: 5%;
+  gap: 1.2rem;
+
+  .indicador {
+    width: 25px;
+    height: 10px;
+    background-color: #f8f9fa;
+    border: none;
+    padding: 0;
+    transition: all 0.3s ease;
+    cursor: pointer;
+
+    &.active {
+      background-color: #ff3333;
+      width: 50px;
+    }
+  }
+}
+
+@media (max-width: 1200px) {
+  .seccionGruposRock {
+    height: auto;
+    width: 100%;
+    background-color: #000000;
+    padding: 2rem 0; 
+  }
+
+  .container {
+    height: auto;
+    margin-bottom: 0;
+  }
+
+  .carousel-container {
+    height: auto;
+    margin-bottom: 0;
+  }
+
+  .row-custom {
+    flex-direction: column;
+    height: auto;
+    padding: 4rem 8rem;
+    gap: 2rem;
+  }
+  
+  .cardCuadriculado.presentacion {
+    order: 2;
+    flex: 0 0 auto;
+    height: auto;
+    width: 100%;
+    flex-direction: row !important;
+    margin-bottom: 0;
+  }
+
+  .texto {
+    order: 1;
+    margin-bottom: 0;
+  }
+
+  .imagenGrupo {
+    width: 50%;
+    border-bottom: none;
+    border-right: 1px solid #818385;
+  }
+
+  .canciones {
+    width: 50%;
+  }
+  
+  .texto {
+    flex: 0 0 auto;
+    height: auto;
+    width: 100%;
+    padding: 1rem;
+  }
+
+  .tituloCardDescripcion {
+    font-size: 2rem; 
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    margin-bottom: 1.5rem;
+  }
+
+  .contenedorImagen {
+    margin-left: 0.5rem;
+    margin-bottom: 0;
+  }
+
+  .imagenPequena {
+    margin-left: 0.5rem;
+    margin-bottom: 0;
+  }
+
+  .descripcion {
+    margin-top: 2rem;
+    font-size: 1rem;
+    font-weight: 300;
+    margin-bottom: 0;
+  }
+
+  .carousel-btn {
+    &.prev {
+      left: 2rem;
+    }
+    &.next {
+      right: 2rem;
+    }
+  }
+
+  .carousel-indicators {
+    height: auto;
+  }
+}
+
+@media (max-width: 767px) {
+  .row-custom {
+    flex-direction: column;
+    height: auto;
+    padding: 4rem 3rem;
+    gap: 2rem;
+  }
+
+  .contenedorImagen {
+    width: 40%;
+  }
+
+  .imagenGrupo {
+    width: 0%;
+    border-bottom: none;
+    border-right: 1px solid #818385;
+  }
+
+  .canciones {
+    width: 100%;
+  }
+
+  .carousel-btn {
+    width: 25px;
+    height: 25px;
+
+    &.prev {
+      left: 1rem;
+    }
+    &.next {
+      right: 1rem;
+    }
+
+    i {
+      font-size: 1rem;
+    }
+  }
+}
